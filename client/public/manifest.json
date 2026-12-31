@@ -1,0 +1,18 @@
+{
+  "name": "TERMWISE — Legal Awareness",
+  "short_name": "TERMWISE",
+  "description": "Understand legal terms, analyze risky clauses, know your rights, and test your legal literacy.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b192c",
+  "theme_color": "#0b192c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
