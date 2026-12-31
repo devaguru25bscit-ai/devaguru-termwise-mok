@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TERMWISE</string>
+    <string name="title_activity_main">TERMWISE</string>
+    <string name="package_name">com.termwise.app</string>
+    <string name="custom_url_scheme">com.termwise.app</string>
+</resources>
